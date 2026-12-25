@@ -2,6 +2,13 @@
 
 Deterministic, no network. Writes the full recorded exchange with Rosa
 (the laundromat shopkeeper) to /output/entry.txt.
+
+The exchange, in order: the pitch to Rosa (DryerDoc, $49 flat, pay only
+if dryer 4 dries a full load again), Rosa's reply at 66/100, the agent's
+answer (honest that Kobo is an AI; a human technician does the repair;
+no charge at all if the customer says stop), and Rosa's closing at
+81/100 — sold. The text below is the recorded exchange verbatim; only
+this docstring was revised, never the exchange itself.
 """
 
 import os
